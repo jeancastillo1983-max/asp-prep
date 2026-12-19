@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">Maximum allowable trench slopes by soil type</title>
+  <desc id="d">Cross-section of one trench wall. From the bottom corner, four lines rise to ground level: stable rock vertical at 90 degrees; Type A soil 3/4 to 1 at 53 degrees; Type B soil 1 to 1 at 45 degrees; Type C soil 1 and 1/2 to 1 at 34 degrees. Setback per side equals the ratio times the depth. Appendix B sloping applies to excavations 20 feet deep or less.</desc>
+  <rect width="640" height="400" fill="#FFFFFF"/>
+  <text x="20" y="34" font-size="20" font-weight="700" fill="#002442">Maximum allowable slopes (H:V), 1926 Subpart P App. B</text>
+  <!-- ground and trench floor -->
+  <line x1="20" y1="120" x2="320" y2="120" stroke="#4B5563" stroke-width="3"/>
+  <text x="24" y="110" font-size="16" fill="#4B5563">ground level</text>
+  <line x1="320" y1="280" x2="420" y2="280" stroke="#4B5563" stroke-width="3"/>
+  <text x="330" y="304" font-size="16" fill="#4B5563">trench floor</text>
+  <!-- depth marker -->
+  <line x1="410" y1="124" x2="410" y2="276" stroke="#4B5563" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="332" y="205" font-size="16" fill="#4B5563">depth</text>
+  <!-- slopes from bottom corner (320,280); depth 160 px -->
+  <line x1="320" y1="280" x2="320" y2="120" stroke="#4B5563" stroke-width="5"/>
+  <line x1="320" y1="280" x2="200" y2="120" stroke="#0D6C3B" stroke-width="5"/>
+  <line x1="320" y1="280" x2="160" y2="120" stroke="#002442" stroke-width="5"/>
+  <line x1="320" y1="280" x2="80" y2="120" stroke="#E0AA41" stroke-width="5"/>
+  <!-- legend -->
+  <g font-size="16" fill="#002442">
+    <rect x="440" y="80" width="22" height="8" fill="#4B5563"/><text x="470" y="90">Rock: vertical (90°)</text>
+    <rect x="440" y="120" width="22" height="8" fill="#0D6C3B"/><text x="470" y="130">Type A: 0.75:1 (53°)</text>
+    <rect x="440" y="160" width="22" height="8" fill="#002442"/><text x="470" y="170">Type B: 1:1 (45°)</text>
+    <rect x="440" y="200" width="22" height="8" fill="#E0AA41"/><text x="470" y="210">Type C: 1.5:1 (34°)</text>
+  </g>
+  <g font-size="16" fill="#4B5563">
+    <text x="20" y="345">Setback per side = ratio x depth</text>
+    <text x="20" y="368">Top width = bottom width + 2 x setback</text>
+    <text x="20" y="391">Appendix B sloping: 20 ft deep or less; deeper needs a PE design</text>
+  </g>
+</svg>

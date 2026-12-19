@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">What the NIOSH Lifting Equation measures</title>
+  <desc id="d">Side view of a lift. H is the horizontal distance from the midpoint of the ankles to the hands. V is the hand height above the floor at the start. D is the vertical travel from origin to destination. RWL = 51 lb x HM x VM x DM x AM x FM x CM; LI = load / RWL.</desc>
+  <rect width="640" height="400" fill="#FFFFFF"/>
+  <text x="320" y="30" text-anchor="middle" font-size="22" font-weight="700" fill="#002442">NIOSH Lifting Equation: H, V and D</text>
+  <line x1="30" y1="300" x2="610" y2="300" stroke="#4B5563" stroke-width="3"/>
+  <!-- worker -->
+  <circle cx="100" cy="90" r="20" fill="none" stroke="#002442" stroke-width="5"/>
+  <line x1="100" y1="110" x2="110" y2="200" stroke="#002442" stroke-width="6"/>
+  <line x1="110" y1="200" x2="95" y2="300" stroke="#002442" stroke-width="6"/>
+  <line x1="110" y1="200" x2="125" y2="300" stroke="#002442" stroke-width="6"/>
+  <line x1="103" y1="130" x2="150" y2="200" stroke="#002442" stroke-width="6"/>
+  <line x1="150" y1="200" x2="185" y2="225" stroke="#002442" stroke-width="6"/>
+  <!-- box at origin -->
+  <rect x="180" y="215" width="60" height="45" fill="#E0AA41" stroke="#002442" stroke-width="2"/>
+  <circle cx="185" cy="225" r="5" fill="#002442"/>
+  <!-- destination shelf and box -->
+  <rect x="430" y="120" width="150" height="8" fill="#4B5563"/>
+  <rect x="470" y="75" width="60" height="45" fill="none" stroke="#E0AA41" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="500" y="150" text-anchor="middle" font-size="16" fill="#4B5563">destination</text>
+  <!-- H -->
+  <line x1="110" y1="320" x2="185" y2="320" stroke="#0D6C3B" stroke-width="3"/>
+  <line x1="110" y1="310" x2="110" y2="330" stroke="#0D6C3B" stroke-width="3"/>
+  <line x1="185" y1="310" x2="185" y2="330" stroke="#0D6C3B" stroke-width="3"/>
+  <line x1="185" y1="230" x2="185" y2="310" stroke="#0D6C3B" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="147" y="350" text-anchor="middle" font-size="18" font-weight="700" fill="#0D6C3B">H</text>
+  <!-- V -->
+  <line x1="270" y1="225" x2="270" y2="300" stroke="#0D6C3B" stroke-width="3"/>
+  <line x1="190" y1="225" x2="275" y2="225" stroke="#0D6C3B" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="282" y="270" font-size="18" font-weight="700" fill="#0D6C3B">V</text>
+  <!-- D -->
+  <line x1="400" y1="97" x2="400" y2="225" stroke="#002442" stroke-width="3"/>
+  <line x1="275" y1="225" x2="405" y2="225" stroke="#002442" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="400" y1="97" x2="470" y2="97" stroke="#002442" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="410" y="170" font-size="18" font-weight="700" fill="#002442">D</text>
+  <!-- legend -->
+  <text x="320" y="355" font-size="16" fill="#002442">H: ankles to hands  V: hand height</text>
+  <text x="320" y="377" font-size="16" fill="#002442">D: vertical travel   LC = 51 lb</text>
+  <text x="30" y="418" font-size="16" fill="#4B5563">RWL = LC x HM x VM x DM x AM x FM x CM</text>
+</svg>

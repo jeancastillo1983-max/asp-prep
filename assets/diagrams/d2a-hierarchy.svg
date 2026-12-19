@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">Hierarchy of controls</title>
+  <desc id="d">Five stacked bands, widest at the top. From most effective to least effective: elimination (remove the hazard), substitution (replace the hazard), engineering controls (isolate people from the hazard), administrative controls (change the way people work), and PPE (protect the worker with personal protective equipment). An arrow on the left shows effectiveness falls going down; an arrow on the right shows reliance on people's behavior rises going down.</desc>
+  <rect width="640" height="400" fill="#FFFFFF"/>
+  <text x="320" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#002442">Hierarchy of controls</text>
+  <!-- bands -->
+  <polygon points="100,48 540,48 516,108 124,108" fill="#002442"/>
+  <text x="320" y="75" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">Elimination</text>
+  <text x="320" y="98" text-anchor="middle" font-size="16" fill="#FFFFFF">Remove the hazard</text>
+  <polygon points="126,114 514,114 490,174 150,174" fill="#0D6C3B"/>
+  <text x="320" y="141" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">Substitution</text>
+  <text x="320" y="164" text-anchor="middle" font-size="16" fill="#FFFFFF">Replace with something less hazardous</text>
+  <polygon points="152,180 488,180 464,240 176,240" fill="#E0AA41"/>
+  <text x="320" y="207" text-anchor="middle" font-size="20" font-weight="700" fill="#002442">Engineering controls</text>
+  <text x="320" y="230" text-anchor="middle" font-size="16" fill="#002442">Isolate people from it</text>
+  <polygon points="178,246 462,246 438,306 202,306" fill="#4B5563"/>
+  <text x="320" y="273" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">Administrative</text>
+  <text x="320" y="296" text-anchor="middle" font-size="16" fill="#FFFFFF">Change how people work</text>
+  <polygon points="204,312 436,312 412,372 228,372" fill="#FFFFFF" stroke="#4B5563" stroke-width="2"/>
+  <text x="320" y="339" text-anchor="middle" font-size="20" font-weight="700" fill="#002442">PPE</text>
+  <text x="320" y="362" text-anchor="middle" font-size="16" fill="#002442">Protect the worker</text>
+  <!-- arrows -->
+  <line x1="50" y1="60" x2="50" y2="350" stroke="#002442" stroke-width="3"/>
+  <polygon points="42,348 58,348 50,366" fill="#002442"/>
+  <text x="38" y="210" font-size="16" fill="#002442" transform="rotate(-90 38 210)" text-anchor="middle">Less effective</text>
+  <line x1="590" y1="60" x2="590" y2="350" stroke="#4B5563" stroke-width="3"/>
+  <polygon points="582,348 598,348 590,366" fill="#4B5563"/>
+  <text x="612" y="210" font-size="16" fill="#4B5563" transform="rotate(90 612 210)" text-anchor="middle">More reliance on people</text>
+</svg>

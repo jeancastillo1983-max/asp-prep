@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">OSHA maximum allowable slopes for excavations 20 feet deep or less</title>
+  <desc id="d">Four slope lines rise from the same trench toe. Stable rock is vertical at 90 degrees. Type A is 3/4 horizontal to 1 vertical, 53 degrees. Type B is 1 to 1, 45 degrees. Type C is 1 and a half to 1, 34 degrees. Setback equals depth times the horizontal number; top width equals bottom width plus two setbacks.</desc>
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#002442">Maximum allowable slopes (H : V)</text>
+  <text x="20" y="54" font-size="16" fill="#4B5563">29 CFR 1926 Subpart P, Appendix B (20 ft deep or less)</text>
+  <!-- ground and trench floor -->
+  <line x1="20" y1="330" x2="80" y2="330" stroke="#4B5563" stroke-width="4"/>
+  <text x="20" y="356" font-size="16" fill="#4B5563">trench floor</text>
+  <!-- depth marker -->
+  <line x1="60" y1="130" x2="60" y2="330" stroke="#4B5563" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="26" y="236" font-size="16" fill="#4B5563">1 V</text>
+  <!-- slopes from toe (80,330); height 200 px = 1 unit -->
+  <line x1="80" y1="330" x2="80" y2="130" stroke="#4B5563" stroke-width="5"/>
+  <line x1="80" y1="330" x2="230" y2="130" stroke="#0D6C3B" stroke-width="5"/>
+  <line x1="80" y1="330" x2="280" y2="130" stroke="#E0AA41" stroke-width="5"/>
+  <line x1="80" y1="330" x2="380" y2="130" stroke="#002442" stroke-width="5"/>
+  <line x1="80" y1="130" x2="380" y2="130" stroke="#4B5563" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="66" y="118" font-size="16" fill="#4B5563">Rock 90°</text>
+  <text x="168" y="100" font-size="16" fill="#0D6C3B" font-weight="700">A 3/4:1</text>
+  <text x="178" y="118" font-size="16" fill="#0D6C3B">53°</text>
+  <text x="262" y="100" font-size="16" fill="#9A6B12" font-weight="700">B 1:1</text>
+  <text x="268" y="118" font-size="16" fill="#9A6B12">45°</text>
+  <text x="340" y="100" font-size="16" fill="#002442" font-weight="700">C 1 1/2:1</text>
+  <text x="356" y="118" font-size="16" fill="#002442">34°</text>
+  <!-- horizontal scale under the lines -->
+  <line x1="80" y1="372" x2="380" y2="372" stroke="#4B5563" stroke-width="2"/>
+  <line x1="80" y1="364" x2="80" y2="380" stroke="#4B5563" stroke-width="2"/>
+  <line x1="230" y1="364" x2="230" y2="380" stroke="#4B5563" stroke-width="2"/>
+  <line x1="280" y1="364" x2="280" y2="380" stroke="#4B5563" stroke-width="2"/>
+  <line x1="380" y1="364" x2="380" y2="380" stroke="#4B5563" stroke-width="2"/>
+  <text x="200" y="396" font-size="16" fill="#4B5563">horizontal setback (H)</text>
+  <!-- notes -->
+  <rect x="410" y="150" width="215" height="200" rx="8" fill="#ffffff" stroke="#002442" stroke-width="2"/>
+  <text x="422" y="178" font-size="16" fill="#002442" font-weight="700">Ratios are H : V</text>
+  <text x="422" y="206" font-size="16" fill="#002442">Setback =</text>
+  <text x="422" y="226" font-size="16" fill="#002442">  depth x H</text>
+  <text x="422" y="256" font-size="16" fill="#002442">Top width =</text>
+  <text x="422" y="276" font-size="16" fill="#002442">  bottom + 2 setbacks</text>
+  <text x="422" y="306" font-size="16" fill="#002442">Angle = arctan(V / H)</text>
+  <text x="422" y="334" font-size="16" fill="#002442">Over 20 ft: PE design</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">Fall clearance stack-up with the anchor at D-ring height</title>
+  <desc id="d">A worker stands on a deck edge with a 6 foot lanyard anchored at D-ring height. A ruler below the deck stacks free fall 6 feet, deceleration up to 3.5 feet, harness stretch about 1 foot and a 2 foot safety margin, for 12.5 feet of required clearance below the deck. If the anchor is at foot level, free fall grows by the D-ring height.</desc>
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="20" y="30" font-size="20" font-weight="700" fill="#002442">Fall clearance stack-up (anchor at D-ring height)</text>
+  <!-- deck -->
+  <rect x="20" y="96" width="200" height="14" fill="#4B5563"/>
+  <text x="24" y="132" font-size="16" fill="#4B5563">deck (walking surface)</text>
+  <!-- anchor post -->
+  <rect x="40" y="46" width="10" height="50" fill="#002442"/>
+  <circle cx="50" cy="56" r="6" fill="#E0AA41"/>
+  <!-- worker stick figure -->
+  <circle cx="150" cy="44" r="9" fill="none" stroke="#002442" stroke-width="3"/>
+  <line x1="150" y1="53" x2="150" y2="78" stroke="#002442" stroke-width="3"/>
+  <line x1="150" y1="78" x2="140" y2="96" stroke="#002442" stroke-width="3"/>
+  <line x1="150" y1="78" x2="160" y2="96" stroke="#002442" stroke-width="3"/>
+  <line x1="150" y1="60" x2="166" y2="72" stroke="#002442" stroke-width="3"/>
+  <circle cx="146" cy="58" r="4" fill="#E0AA41"/>
+  <path d="M56 56 Q100 66 142 58" fill="none" stroke="#E0AA41" stroke-width="3"/>
+  <text x="14" y="48" font-size="16" fill="#9A6B12">6 ft lanyard</text>
+  <!-- ruler: 20 px per ft from y=110 -->
+  <line x1="300" y1="110" x2="300" y2="360" stroke="#4B5563" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="320" y="110" width="40" height="120" fill="#002442"/>
+  <rect x="320" y="230" width="40" height="70" fill="#E0AA41"/>
+  <rect x="320" y="300" width="40" height="20" fill="#4B5563"/>
+  <rect x="320" y="320" width="40" height="40" fill="#0D6C3B"/>
+  <text x="372" y="176" font-size="16" fill="#002442">Free fall: 6 ft (max 6 ft)</text>
+  <text x="372" y="270" font-size="16" fill="#002442">Deceleration: up to 3.5 ft</text>
+  <text x="372" y="316" font-size="16" fill="#002442">Stretch: about 1 ft</text>
+  <text x="372" y="346" font-size="16" fill="#002442">Safety margin: 2 ft</text>
+  <line x1="300" y1="360" x2="620" y2="360" stroke="#4B5563" stroke-width="4"/>
+  <text x="372" y="388" font-size="16" font-weight="700" fill="#002442">Total: 12.5 ft below the deck</text>
+  <!-- notes -->
+  <text x="20" y="176" font-size="16" fill="#002442">Feet drop as far</text>
+  <text x="20" y="196" font-size="16" fill="#002442">as the D-ring does.</text>
+  <text x="20" y="236" font-size="16" fill="#002442">Anchor at foot level?</text>
+  <text x="20" y="256" font-size="16" fill="#002442">Free fall = lanyard +</text>
+  <text x="20" y="276" font-size="16" fill="#002442">D-ring height (6 + 5 = 11 ft).</text>
+  <text x="20" y="316" font-size="16" fill="#002442">Use the manufacturer's</text>
+  <text x="20" y="336" font-size="16" fill="#002442">numbers for your system.</text>
+</svg>

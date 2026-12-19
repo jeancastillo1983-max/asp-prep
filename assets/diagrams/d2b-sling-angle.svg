@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+  <title id="t">Sling angle and load angle factor</title>
+  <desc id="d">A two-leg bridle hangs from one hook and lifts a load. The sling angle is measured from horizontal. A table shows the load angle factor, 1 divided by the sine of the angle: 90 degrees 1.000, 60 degrees 1.155, 45 degrees 1.414, 30 degrees 2.000. Tension per leg equals load divided by number of legs times the factor. Angles below 30 degrees should not be used without a qualified person's approval.</desc>
+  <rect width="640" height="400" fill="#FFFFFF"/>
+  <text x="20" y="34" font-size="20" font-weight="700" fill="#002442">Lower sling angle = higher tension in each leg</text>
+  <!-- hook -->
+  <circle cx="170" cy="80" r="10" fill="none" stroke="#002442" stroke-width="4"/>
+  <!-- slings to pick points (60 deg-ish) -->
+  <line x1="170" y1="90" x2="80" y2="250" stroke="#E0AA41" stroke-width="5"/>
+  <line x1="170" y1="90" x2="260" y2="250" stroke="#E0AA41" stroke-width="5"/>
+  <!-- load -->
+  <rect x="60" y="250" width="220" height="70" fill="#002442"/>
+  <text x="140" y="292" font-size="18" fill="#FFFFFF">LOAD</text>
+  <!-- horizontal reference and angle -->
+  <line x1="80" y1="250" x2="140" y2="250" stroke="#4B5563" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M 120 250 A 40 40 0 0 0 100 215" fill="none" stroke="#0D6C3B" stroke-width="3"/>
+  <text x="124" y="232" font-size="16" fill="#0D6C3B">angle</text>
+  <text x="40" y="350" font-size="16" fill="#4B5563">Angle is measured from horizontal</text>
+  <!-- table -->
+  <g font-size="18" fill="#002442">
+    <text x="360" y="90" font-weight="700">Angle</text><text x="470" y="90" font-weight="700">Factor</text>
+    <line x1="355" y1="100" x2="600" y2="100" stroke="#4B5563" stroke-width="2"/>
+    <text x="360" y="128">90°</text><text x="470" y="128">1.000</text>
+    <text x="360" y="160">60°</text><text x="470" y="160">1.155</text>
+    <text x="360" y="192">45°</text><text x="470" y="192">1.414</text>
+    <text x="360" y="224">30°</text><text x="470" y="224">2.000</text>
+  </g>
+  <g font-size="16" fill="#4B5563">
+    <text x="360" y="262">Factor = 1 / sin(angle) = L / H</text>
+    <text x="360" y="290">Tension per leg =</text>
+    <text x="360" y="312">(load / legs) x factor</text>
+    <text x="360" y="350" fill="#002442">Below 30°: only with a</text>
+    <text x="360" y="372" fill="#002442">qualified person's approval</text>
+  </g>
+</svg>
